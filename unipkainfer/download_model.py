@@ -26,7 +26,7 @@ def download_unipka_model(
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=(
-            "Download selected Uni-pKa model checkpoints. By default, fold 1 "
+            f"Download selected Uni-pKa model checkpoints. By default, fold {DEFAULT_FOLD} "
             "is stored in unipkainfer's per-user data directory."
         )
     )
@@ -48,8 +48,8 @@ def _parser() -> argparse.ArgumentParser:
         default=(DEFAULT_FOLD,),
         metavar="N",
         help=(
-            "Fold(s) to prefetch (default: 1), for example: "
-            "--fold 1 or --fold 0 1 2 3 4."
+            f"Fold(s) to prefetch (default: {DEFAULT_FOLD}), for example: "
+            f"--fold {DEFAULT_FOLD} or --fold 0 1 2 3 4."
         ),
     )
     return parser

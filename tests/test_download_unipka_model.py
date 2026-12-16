@@ -39,9 +39,9 @@ def test_ensure_checkpoint_rejects_unknown_fold(tmp_path):
         models.ensure_checkpoint(tmp_path, 5)
 
 
-def test_prefetch_command_defaults_to_fold_one(monkeypatch, tmp_path):
+def test_prefetch_command_defaults_to_fold_two(monkeypatch, tmp_path):
     captured = {}
-    checkpoint = tmp_path / "models" / "fold_1" / "checkpoint_best.pt"
+    checkpoint = tmp_path / "models" / "fold_2" / "checkpoint_best.pt"
 
     def mock_prefetch(folds, *, model_dir, progressbar=True):
         captured.update(folds=tuple(folds), model_dir=model_dir)
@@ -53,7 +53,7 @@ def test_prefetch_command_defaults_to_fold_one(monkeypatch, tmp_path):
 
     assert result == (checkpoint,)
     assert captured == {
-        "folds": (1,),
+        "folds": (2,),
         "model_dir": tmp_path / "models",
     }
 

@@ -25,7 +25,7 @@ python -m pip install unipkainfer
 ```
 
 The selected model fold is downloaded from Hugging Face on first use and
-verified by its SHA-256 checksum. The default is fold 1. Checkpoints are cached
+verified by its SHA-256 checksum. The default is fold 2. Checkpoints are cached
 in the user data directory, normally:
 
 ```text
@@ -36,7 +36,7 @@ The download can be prepared ahead of time, for example when building a
 container:
 
 ```bash
-unipka-download-model --fold 1
+unipka-download-model --fold 2
 ```
 
 Use multiple values to prefetch several folds:
