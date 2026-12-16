@@ -13,7 +13,7 @@ from .paths import default_model_dir
 
 MODEL_REPOSITORY = "bindresearch/pkasso_unipka"
 MODEL_REVISION = "e28a5917f80556f026acee909fd6b6989d915e54"
-DEFAULT_FOLD = 1
+DEFAULT_FOLD = 2
 MODEL_REGISTRY = {
     "fold_0/checkpoint_best.pt": "sha256:4d5a5fc955f29f456518a58e87de5e3c86737660c4cd512aa058cd049062a200",
     "fold_1/checkpoint_best.pt": "sha256:6bf5e354860c717beb8d5eb3968a9ddbd526fc8e3defebdcad12074723f8b3b1",
